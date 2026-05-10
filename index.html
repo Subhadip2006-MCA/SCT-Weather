@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SCT WEATHER</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <div class="app-container">
+
+    <!-- LEFT PANEL -->
+
+    <div class="left-panel">
+
+      <div class="top-section">
+
+        <h1>🌦 SCT WEATHER</h1>
+
+        <button id="themeBtn">🌙</button>
+
+      </div>
+
+      <div class="search-box">
+
+        <input type="text" id="cityInput" placeholder="Search city...">
+
+        <button onclick="getWeather()">Search</button>
+
+        <button onclick="getLocationWeather()">📍</button>
+
+      </div>
+
+      <div class="main-weather">
+
+        <img id="weatherIcon" src="" alt="Weather Icon">
+
+        <h2 id="cityName">Kharagpur</h2>
+
+        <h1 id="temperature">--°C</h1>
+
+        <p id="description">Weather Description</p>
+
+      </div>
+
+      <div class="weather-details">
+
+        <div class="detail-card">
+          <h3>💧 Humidity</h3>
+          <p id="humidity">--%</p>
+        </div>
+
+        <div class="detail-card">
+          <h3>🌬 Wind</h3>
+          <p id="wind">-- km/h</p>
+        </div>
+
+        <div class="detail-card">
+          <h3>🌡 Feels Like</h3>
+          <p id="feelsLike">--°C</p>
+        </div>
+
+        <div class="detail-card">
+          <h3>👁 Visibility</h3>
+          <p id="visibility">-- km</p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+
+    <div class="right-panel">
+
+      <div class="forecast-section">
+
+        <h2>📅 5 Day Forecast</h2>
+
+        <div id="forecastContainer" class="forecast-container"></div>
+
+      </div>
+
+    </div>
+
+  </div>
+  
+
+  <script src="script.js"></script>
+  
+
+</body>
+
+</html>
